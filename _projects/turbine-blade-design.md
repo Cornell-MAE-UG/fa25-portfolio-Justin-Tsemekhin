@@ -25,5 +25,7 @@ One thing I found interesting was how different the actual testing results were 
 ## **My Contribution**
 Within my group, I was responsible for coming up with the overall design philosophy, so the airfoil we would use as well as obtaining the necessary data for angle of attack. Additionally, I set up an excel formula that calculated the Reynolds number at each station along the span, along with the relative angle of oncoming wind. This gave us working dimensions for the final airfoil, with local chord length and pitch, as well as overall dimensions. Finally, we tested and analyzed the data as a group with a cumulative design review and report as linked below. 
 
-[View Design Review Presentation]({{ '/assets/Wind-Turbine-Design-Review.pdf' | relative_url }})
-[View Full Report]({{ '/assets/Wind-Turbine-Report.pdf' | relative_url }})
+![cad file]({{ "/assets/images/turbine-cad.png" | relative_url }}){: style="width: 550px;"}
+
+- [View Design Review Presentation]({{ '/assets/Wind-Turbine-Design-Review.pdf' | relative_url }})
+- [View Full Report]({{ '/assets/Wind-Turbine-Report.pdf' | relative_url }})
